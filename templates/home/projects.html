@@ -1,0 +1,14 @@
+<!-- Homepage: projects. Content slots are supplied by tools/pages.py. -->
+<section class="section container" id="projects">
+  ${projects_heading}
+  <div class="filter-row">
+    <div class="filters" role="group" aria-label="Filter projects">
+      ${project_filters}
+    </div>
+    <span id="projectCount" class="mono muted" role="status">${project_count} projects</span>
+  </div>
+  <div class="projects-grid">
+    ${project_cards}
+  </div>
+  <div class="directory-link">${project_directory_link}</div>
+</section>
